@@ -57,6 +57,7 @@
 # Blog posts and Contributions 
 
 <!-- BLOG-POST-LIST:START -->
+- [Building Arachne with Kiro: Dependency Fixes That Arrive With Proof](https://medium.com/@aadhi0612/i-didnt-want-another-list-of-alerts-30959b0ecd12?source=rss-db543355fc99------2)
 - [Unveiling the World of &lpar;VAEs&rpar;](https://medium.com/@aadhi0612/unveiling-the-world-of-vaes-c2c5802b5830?source=rss-db543355fc99------2)
 - [Are artificial intelligence and machine learning the same?](https://medium.com/@aadhi0612/are-artificial-intelligence-and-machine-learning-the-same-ec637cffe0bf?source=rss-db543355fc99------2)
 - [Will artificial intelligence replace humans?](https://medium.com/@aadhi0612/will-artificial-intelligence-replace-humans-ad1fa59322b6?source=rss-db543355fc99------2)
@@ -66,7 +67,6 @@
 - [Building a Face Mask Detector using Python and OpenCV](https://medium.com/@aadhi0612/building-a-face-mask-detector-using-python-and-opencv-2654e28d8d76?source=rss-db543355fc99------2)
 - [What is Generative AI: How does it Revolutionize AI](https://medium.com/@aadhi0612/what-is-generative-ai-how-does-it-revolutionize-ai-427e3fbc59fd?source=rss-db543355fc99------2)
 - [What is a Neural Network? How to Visualize It? #Blog-2](https://medium.com/@aadhi0612/what-is-a-neural-network-how-to-visualize-it-blog-2-c119758a24e?source=rss-db543355fc99------2)
-- [Understanding AI: How It Works and Its Impact](https://medium.com/@aadhi0612/understanding-ai-how-it-works-and-its-impact-5b39484cb0c9?source=rss-db543355fc99------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
